@@ -1,8 +1,3 @@
-<!--
-  PORTFOLIO CASE STUDY — fill the two placeholders below, then this is ready to publish publicly.
-  Search for: [YOUR NAME]  and  [your-email-or-linkedin]
--->
-
 <p align="center">
   <img src="assets/logo.png" alt="ToroDocs" width="120">
 </p>
@@ -182,10 +177,10 @@ just reach out.
 
 ## About
 
-Designed, built, and operated end-to-end by **[YOUR NAME]** — full-stack product engineering, from the
+Designed, built, and operated end-to-end by **Jessie Martin** — full-stack product engineering, from the
 signing cryptography to the Stripe billing to the deployment.
 
-📫 **[your-email-or-linkedin]** &nbsp;·&nbsp; 🌐 [torodocs.com](https://torodocs.com)
+📫 **nvitguru@gmail.com** &nbsp;·&nbsp; 🌐 [torodocs.com](https://torodocs.com)
 
 ---
 
